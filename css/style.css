@@ -1,0 +1,40 @@
+:root {
+    --primary-color: #0d6efd;
+    --dark-color: #1a1e21;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background: linear-gradient(var(--primary-color), var(--dark-color));
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+    transition: 0.1s;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, rgb(9, 172, 184), rgb(16, 120, 218));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+
+.bg-blue {
+    background-color: #02489e;
+}
+
+.title-underline{
+    text-decoration: underline;
+}
